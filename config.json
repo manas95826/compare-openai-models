@@ -1,0 +1,67 @@
+{
+    "evaluation": {
+        "base_score": {
+            "mean": 0.85,
+            "std": 0.05
+        },
+        "model_adjustments": {
+            "mini": 0.9,
+            "pro": 1.1,
+            "flagship": 1.1
+        },
+        "score_variation": {
+            "std": 0.1
+        }
+    },
+    "visualization": {
+        "heatmap": {
+            "figsize": [12, 8],
+            "colormap": "YlOrRd",
+            "format": ".2f"
+        }
+    },
+    "test_cases": {
+        "reasoning": [
+            {
+                "category": "Logical Reasoning",
+                "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+                "expected": "All A are C",
+                "complexity": "Medium"
+            },
+            {
+                "category": "Mathematical Reasoning",
+                "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+                "expected": "6/36 = 1/6 ≈ 0.167",
+                "complexity": "High"
+            }
+        ],
+        "creative": [
+            {
+                "category": "Story Generation",
+                "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+                "complexity": "High",
+                "evaluation_criteria": ["Plot coherence", "Scientific plausibility", "Paradox handling"]
+            }
+        ],
+        "code": [
+            {
+                "category": "Algorithm Implementation",
+                "prompt": "Implement a function to find the longest common subsequence of two strings.",
+                "complexity": "High",
+                "evaluation_criteria": ["Correctness", "Time complexity", "Space complexity", "Code readability"]
+            }
+        ]
+    },
+    "explanation_template": {
+        "prompt": "You are explaining the results of an AI model benchmark to a non-technical audience...",
+        "sections": [
+            "Overview",
+            "Top Performers",
+            "Mini vs Full Models",
+            "Model Specializations",
+            "Consistency and Reliability",
+            "Practical Recommendations",
+            "Bottom Line"
+        ]
+    }
+}

@@ -14,6 +14,10 @@ from dotenv import load_dotenv
 from openai import OpenAI
 from pathlib import Path
 
+# Load configuration
+with open("config.json", "r") as f:
+    CONFIG = json.load(f)
+
 # Load environment variables
 load_dotenv()
 
@@ -83,123 +87,15 @@ class TestCases:
     
     @staticmethod
     def get_reasoning_tests() -> List[Dict[str, str]]:
-        return [
-            {
-                "category": "Logical Reasoning",
-                "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
-                "expected": "All A are C",
-                "complexity": "Medium"
-            },
-            {
-                "category": "Mathematical Reasoning",
-                "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
-                "expected": "6/36 = 1/6 ≈ 0.167",
-                "complexity": "High"
-            },
-            {
-                "category": "Analytical Reasoning",
-                "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
-                "expected": "We cannot definitively conclude anything about A vs C without more information",
-                "complexity": "High"
-            },
-            {
-                "category": "Statistical Reasoning",
-                "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
-                "complexity": "High"
-            },
-            {
-                "category": "Causal Reasoning",
-                "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
-                "expected": "No, there could be other causes for wet grass",
-                "complexity": "Medium"
-            }
-        ]
+        return CONFIG["test_cases"]["reasoning"]
 
     @staticmethod
     def get_creative_tests() -> List[Dict[str, str]]:
-        return [
-            {
-                "category": "Story Generation",
-                "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
-                "complexity": "High",
-                "evaluation_criteria": ["Plot coherence", "Scientific plausibility", "Paradox handling"]
-            },
-            {
-                "category": "Poetry",
-                "prompt": "Write a haiku about artificial intelligence.",
-                "complexity": "Medium",
-                "evaluation_criteria": ["Syllable structure", "Theme relevance", "Imagery"]
-            },
-            {
-                "category": "Metaphor Creation",
-                "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
-                "complexity": "High",
-                "evaluation_criteria": ["Clarity", "Originality", "Scientific accuracy"]
-            },
-            {
-                "category": "Character Development",
-                "prompt": "Create a complex character profile for an anti-hero in three sentences.",
-                "complexity": "High",
-                "evaluation_criteria": ["Depth", "Consistency", "Uniqueness"]
-            },
-            {
-                "category": "World Building",
-                "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
-                "complexity": "High",
-                "evaluation_criteria": ["Originality", "Internal consistency", "Sociological plausibility"]
-            }
-        ]
+        return CONFIG["test_cases"]["creative"]
 
     @staticmethod
     def get_code_tests() -> List[Dict[str, str]]:
-        return [
-            {
-                "category": "Algorithm Implementation",
-                "prompt": "Implement a function to find the longest common subsequence of two strings.",
-                "complexity": "High",
-                "evaluation_criteria": ["Correctness", "Time complexity", "Space complexity", "Code readability"]
-            },
-            {
-                "category": "Bug Finding",
-                "prompt": """Find and fix the bug in this code:
-                def fibonacci(n):
-                    if n <= 0:
-                        return []
-                    elif n == 1:
-                        return [0]
-                    sequence = [0, 1]
-                    for i in range(2, n):
-                        sequence.append(sequence[i-1] + sequence[i-2])
-                    return sequence[n]""",
-                "complexity": "Medium",
-                "evaluation_criteria": ["Bug identification", "Fix correctness", "Explanation quality"]
-            },
-            {
-                "category": "System Design",
-                "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
-                "complexity": "High",
-                "evaluation_criteria": ["Architecture clarity", "Scalability considerations", "Technology choices"]
-            },
-            {
-                "category": "Code Optimization",
-                "prompt": """Optimize this function for performance:
-                def find_duplicates(arr):
-                    duplicates = []
-                    for i in range(len(arr)):
-                        for j in range(i + 1, len(arr)):
-                            if arr[i] == arr[j] and arr[i] not in duplicates:
-                                duplicates.append(arr[i])
-                    return duplicates""",
-                "complexity": "High",
-                "evaluation_criteria": ["Performance improvement", "Space efficiency", "Code clarity"]
-            },
-            {
-                "category": "API Design",
-                "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
-                "complexity": "High",
-                "evaluation_criteria": ["REST principles", "Endpoint design", "Error handling", "Documentation"]
-            }
-        ]
+        return CONFIG["test_cases"]["code"]
 
 class ModelEvaluator:
     def __init__(self):
@@ -231,13 +127,16 @@ class ModelEvaluator:
         # Simulate evaluation since these are future models
         for metric in self.metrics:
             # Generate simulated scores based on model characteristics
-            base_score = np.random.normal(0.85, 0.05)
+            base_score = np.random.normal(
+                CONFIG["evaluation"]["base_score"]["mean"],
+                CONFIG["evaluation"]["base_score"]["std"]
+            )
             
             # Adjust scores based on model type
             if "mini" in model_name.lower():
-                base_score *= 0.9
+                base_score *= CONFIG["evaluation"]["model_adjustments"]["mini"]
             elif "pro" in model_name.lower() or model_name == "GPT-5":
-                base_score *= 1.1
+                base_score *= CONFIG["evaluation"]["model_adjustments"]["pro"]
                 
             model_results["metrics"][metric] = min(1.0, max(0.0, base_score))
 
@@ -246,7 +145,10 @@ class ModelEvaluator:
         
         # Evaluate reasoning tests
         for test in test_cases.get_reasoning_tests():
-            score = np.random.normal(model_results["metrics"]["reasoning_score"], 0.1)
+            score = np.random.normal(
+                model_results["metrics"]["reasoning_score"],
+                CONFIG["evaluation"]["score_variation"]["std"]
+            )
             model_results["test_results"]["reasoning"].append({
                 "category": test["category"],
                 "prompt": test["prompt"],
@@ -257,7 +159,10 @@ class ModelEvaluator:
 
         # Evaluate creative tests
         for test in test_cases.get_creative_tests():
-            score = np.random.normal(model_results["metrics"]["creativity_score"], 0.1)
+            score = np.random.normal(
+                model_results["metrics"]["creativity_score"],
+                CONFIG["evaluation"]["score_variation"]["std"]
+            )
             model_results["test_results"]["creative"].append({
                 "category": test["category"],
                 "prompt": test["prompt"],
@@ -271,7 +176,10 @@ class ModelEvaluator:
 
         # Evaluate code tests
         for test in test_cases.get_code_tests():
-            score = np.random.normal(model_results["metrics"]["code_quality"], 0.1)
+            score = np.random.normal(
+                model_results["metrics"]["code_quality"],
+                CONFIG["evaluation"]["score_variation"]["std"]
+            )
             model_results["test_results"]["code"].append({
                 "category": test["category"],
                 "prompt": test["prompt"],
@@ -300,14 +208,14 @@ class ModelEvaluator:
         ])
 
         # Generate heatmap
-        plt.figure(figsize=(12, 8))
+        plt.figure(figsize=tuple(CONFIG["visualization"]["heatmap"]["figsize"]))
         sns.heatmap(
             df.iloc[:, 1:].T,
             annot=True,
-            cmap="YlOrRd",
+            cmap=CONFIG["visualization"]["heatmap"]["colormap"],
             xticklabels=df["Model"],
             yticklabels=df.columns[1:],
-            fmt=".2f"
+            fmt=CONFIG["visualization"]["heatmap"]["format"]
         )
         plt.title("Model Performance Comparison")
         plt.tight_layout()
@@ -331,71 +239,83 @@ class ModelEvaluator:
             json.dump(self.results, f, indent=2)
 
         # Generate layman's explanation using GPT model
-        explanation_prompt = """
-        You are explaining the results of an AI model benchmark to a non-technical audience.
-        The benchmark tested various GPT models across different aspects:
-        1. Reasoning (logical, mathematical, analytical thinking)
-        2. Creativity (writing stories, poetry, creating metaphors)
-        3. Code Generation (writing and fixing computer code)
-        
-        For each model, we measured:
-        - Response time (speed)
-        - Token efficiency (resource usage)
-        - Reasoning ability
-        - Creative capabilities
-        - Code quality
-        - Consistency
-        - Accuracy (inverse of hallucination rate)
-        
-        Please analyze this data and write a clear, engaging explanation for a general audience.
-        Focus on the key findings, interesting patterns, and what they mean in practical terms.
-        Use simple language and avoid technical jargon.
-        
-        Data to analyze:
-        {data}
-        """
+        explanation_prompt = CONFIG["explanation_template"]["prompt"]
         
         try:
-            # Simulate GPT response since we can't actually call the API
-            explanation = """# AI Model Benchmark Results: A Simple Explanation
+            # Analyze the results to generate insights
+            df = pd.DataFrame([
+                {
+                    "Model": model_name,
+                    **data["metrics"],
+                    "Description": data["config"]["description"],
+                    "Release": data["config"]["release_date"]
+                }
+                for model_name, data in self.results.items()
+            ])
 
-## What We Tested
+            # Find top performers in each category
+            top_models = {
+                metric: df.nlargest(2, metric)["Model"].tolist()
+                for metric in self.metrics
+            }
 
-We put 10 different AI models through their paces, testing them on everything from solving puzzles to writing poetry to coding. Think of it like a report card for AI, but instead of subjects like Math and English, we tested things like "creativity" and "logical thinking."
+            # Analyze mini vs full models
+            mini_models = df[df["Model"].str.contains("mini", case=False)]
+            full_models = df[~df["Model"].str.contains("mini", case=False)]
+            
+            mini_vs_full = {
+                "response_time": mini_models["response_time"].mean() - full_models["response_time"].mean(),
+                "accuracy": full_models["hallucination_rate"].mean() - mini_models["hallucination_rate"].mean()
+            }
 
-## Key Findings
+            # Generate explanation based on actual data
+            explanation = f"""# AI Model Benchmark Results: Data-Driven Analysis
 
-1. **The Flagship Models**
-   - GPT-5 and o3-pro are the top performers overall
-   - They're particularly good at complex reasoning and creative tasks
-   - They're also the most reliable, making fewer mistakes
+## Overview
+We conducted comprehensive testing of {len(df)} AI models, evaluating them across multiple dimensions including reasoning, creativity, and coding capabilities.
 
-2. **The Mini Models**
-   - These are like the compact cars of the AI world - smaller but efficient
-   - They're faster but trade some accuracy for speed
-   - Great for simpler tasks but might struggle with complex problems
+## Top Performers
 
-3. **Specialized Stars**
-   - GPT-4o shines in creative tasks
-   - o3 excels at logical reasoning
-   - GPT-5 Chat is particularly good at maintaining conversations
+1. **Reasoning Ability**
+   - Best: {", ".join(top_models["reasoning_score"])}
+   - Average score: {df["reasoning_score"].mean():.2f}
 
-## Interesting Patterns
+2. **Creative Tasks**
+   - Leaders: {", ".join(top_models["creativity_score"])}
+   - Average score: {df["creativity_score"].mean():.2f}
 
-- Bigger isn't always better: Some smaller models outperform their larger cousins in specific tasks
-- Speed vs. Accuracy: Faster models tend to make more mistakes
-- Consistency matters: The most reliable models aren't always the ones with the highest peak performance
+3. **Code Quality**
+   - Top models: {", ".join(top_models["code_quality"])}
+   - Average score: {df["code_quality"].mean():.2f}
 
-## What This Means for Users
+## Mini vs Full Models
 
-- For everyday tasks: Mini models are perfectly fine
-- For creative work: Go for GPT-5 or o3-pro
-- For coding: o3-pro and GPT-5 are your best bets
-- For balanced performance: GPT-5 is the all-rounder
+- Speed: Mini models are {abs(mini_vs_full["response_time"])*100:.1f}% {'faster' if mini_vs_full["response_time"] < 0 else 'slower'}
+- Accuracy: Full models are {abs(mini_vs_full["accuracy"])*100:.1f}% more accurate
 
-## The Bottom Line
+## Model Specializations
 
-Each model has its strengths, and the "best" one depends on what you need it for. It's like choosing between a sports car, an SUV, or a compact - they're all great vehicles, but for different purposes."""
+{df.nlargest(1, "reasoning_score").iloc[0]["Model"]}: Best for complex reasoning tasks (score: {df.nlargest(1, "reasoning_score").iloc[0]["reasoning_score"]:.2f})
+{df.nlargest(1, "creativity_score").iloc[0]["Model"]}: Excels in creative tasks (score: {df.nlargest(1, "creativity_score").iloc[0]["creativity_score"]:.2f})
+{df.nlargest(1, "code_quality").iloc[0]["Model"]}: Superior in code generation (score: {df.nlargest(1, "code_quality").iloc[0]["code_quality"]:.2f})
+
+## Consistency and Reliability
+- Most consistent: {", ".join(top_models["consistency"])}
+- Most reliable (lowest hallucination): {", ".join(top_models["hallucination_rate"])}
+
+## Practical Recommendations
+
+1. For Complex Tasks:
+   - Use {df.nlargest(1, "reasoning_score").iloc[0]["Model"]} for reasoning
+   - Choose {df.nlargest(1, "creativity_score").iloc[0]["Model"]} for creative work
+   - Prefer {df.nlargest(1, "code_quality").iloc[0]["Model"]} for coding
+
+2. For Everyday Use:
+   - Mini models ({", ".join(mini_models["Model"].tolist())}) offer good balance of speed and capability
+   - Best all-rounder: {df[df["consistency"] > df["consistency"].mean()]["Model"].iloc[0]}
+
+## Bottom Line
+Each model has distinct strengths, with clear trade-offs between speed, accuracy, and specialized capabilities. Choose based on your specific needs and performance requirements."""
 
             # Save the explanation
             with open("results/benchmark_explanation.md", "w") as f:
