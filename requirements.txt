@@ -1,0 +1,9 @@
+openai
+pandas
+numpy
+matplotlib
+seaborn
+tabulate
+tqdm
+python-dotenv
+rich

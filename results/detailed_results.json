@@ -1,0 +1,1712 @@
+{
+  "GPT-5": {
+    "config": {
+      "model": "gpt-5",
+      "release_date": "2025-08-07",
+      "description": "Flagship model, multimodal, enterprise-ready"
+    },
+    "metrics": {
+      "response_time": 0.9256902191686611,
+      "token_count": 0.9960072471005592,
+      "reasoning_score": 0.9850719339210482,
+      "creativity_score": 0.9167197003545532,
+      "code_quality": 0.9347064372421987,
+      "consistency": 0.8922934532571773,
+      "hallucination_rate": 0.9552828856180483
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.9791832325228237,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.9421617178799895,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 1.0,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.9251120864246909,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.968883890039438,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 1.0,
+            "Scientific plausibility": 1.0,
+            "Paradox handling": 1.0
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.7433875155677122,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.6935558936753318,
+            "Theme relevance": 0.7477093911817826,
+            "Imagery": 0.7180105685372714
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.6915514431197238,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.6999874278390198,
+            "Originality": 0.6267221317529419,
+            "Scientific accuracy": 0.6838108042368972
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 1.0,
+            "Consistency": 1.0,
+            "Uniqueness": 1.0
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 1.0,
+            "Internal consistency": 1.0,
+            "Sociological plausibility": 1.0
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.9976465254117637,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 1.0,
+            "Time complexity": 0.9418317819387357,
+            "Space complexity": 0.9980185786184201,
+            "Code readability": 0.9600914299127067
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 1.0,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 1.0,
+            "Fix correctness": 0.9869389442395337,
+            "Explanation quality": 1.0
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.8280681371616174,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.7998056133200686,
+            "Scalability considerations": 0.872641156138007,
+            "Technology choices": 0.8094761071142295
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.8763529646783872,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.8027595995705726,
+            "Space efficiency": 0.8603998335799632,
+            "Code clarity": 0.8282082083568637
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.8846499496523412,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.7679127671536292,
+            "Endpoint design": 0.9404489663069027,
+            "Error handling": 0.87279348113717,
+            "Documentation": 1.0
+          }
+        }
+      ]
+    }
+  },
+  "GPT-5 Mini": {
+    "config": {
+      "model": "gpt-5-mini",
+      "release_date": "2025-08-07",
+      "description": "Lightweight version"
+    },
+    "metrics": {
+      "response_time": 0.8028593986695104,
+      "token_count": 0.738390280534147,
+      "reasoning_score": 0.7736068542505495,
+      "creativity_score": 0.779735729790045,
+      "code_quality": 0.8508031122225598,
+      "consistency": 0.6903121512215705,
+      "hallucination_rate": 0.8170634891299219
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.7168329960501375,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.6960201965882862,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.6513537762469787,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.7030010753719951,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.7782862906267211,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.6667901519969078,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.670186544859873,
+            "Scientific plausibility": 0.6331646458587327,
+            "Paradox handling": 0.6959220571761678
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 1.0,
+            "Theme relevance": 1.0,
+            "Imagery": 1.0
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.7400746379552527,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.6986172521158873,
+            "Originality": 0.7187458632359385,
+            "Scientific accuracy": 0.7413652656321252
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.8224248680270632,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.7732714047470295,
+            "Consistency": 0.8395538084244005,
+            "Uniqueness": 0.8141345890036387
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 1.0,
+            "Internal consistency": 1.0,
+            "Sociological plausibility": 1.0
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.7872955665670045,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 0.7564842626221828,
+            "Time complexity": 0.8447598797465173,
+            "Space complexity": 0.7957197121779229,
+            "Code readability": 0.7714537749023557
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.9359896991813935,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 1.0,
+            "Fix correctness": 0.9411271218234265,
+            "Explanation quality": 0.9544389810910827
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.834442563936602,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.8529211664405069,
+            "Scalability considerations": 0.9024357269826944,
+            "Technology choices": 0.7322710925089732
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.9660346419713085,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.9112477423182249,
+            "Space efficiency": 0.8971995361752073,
+            "Code clarity": 0.9524097858383214
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.5029870138208746,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.4596444426445996,
+            "Endpoint design": 0.5222058982073559,
+            "Error handling": 0.4792653331484718,
+            "Documentation": 0.48793485127029457
+          }
+        }
+      ]
+    }
+  },
+  "GPT-5 Chat": {
+    "config": {
+      "model": "gpt-5-chat",
+      "release_date": "2025-08-07",
+      "description": "Fine-tuned for conversations"
+    },
+    "metrics": {
+      "response_time": 0.8217058608854937,
+      "token_count": 0.8005933958343443,
+      "reasoning_score": 0.8622283021015914,
+      "creativity_score": 0.9001890171886351,
+      "code_quality": 0.8687021525502384,
+      "consistency": 0.895410894940884,
+      "hallucination_rate": 0.8426852108767118
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.9357251946369696,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.8238515804856238,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.9443482535664283,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.7208057303134264,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.7736378455552207,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.9010864097234761,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.8985365468541592,
+            "Scientific plausibility": 0.9222539746694504,
+            "Paradox handling": 0.9404866010545567
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.8183859129817661,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.7876112974449387,
+            "Theme relevance": 0.8306224864528023,
+            "Imagery": 0.7031002126211953
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 1.0,
+            "Originality": 1.0,
+            "Scientific accuracy": 1.0
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.6968458585936967,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.6649960094639654,
+            "Consistency": 0.6708260758279346,
+            "Uniqueness": 0.7726807476695775
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 1.0,
+            "Internal consistency": 1.0,
+            "Sociological plausibility": 1.0
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.8767724709088697,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 0.8694586614189665,
+            "Time complexity": 0.9118542165497484,
+            "Space complexity": 0.9615059344691052,
+            "Code readability": 0.8696676221526847
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.8401635073112145,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 0.9761876020233949,
+            "Fix correctness": 0.8265559824259544,
+            "Explanation quality": 0.8293953579259152
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.9013738190628957,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.8971175944153487,
+            "Scalability considerations": 0.8668505226576402,
+            "Technology choices": 0.9951248393092331
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.8667335731408199,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.9218864939381636,
+            "Space efficiency": 0.8165664335598224,
+            "Code clarity": 0.9023060799987874
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.6842808043915931,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.7416209653706621,
+            "Endpoint design": 0.7443505163900686,
+            "Error handling": 0.7486931423176625,
+            "Documentation": 0.6931553612423209
+          }
+        }
+      ]
+    }
+  },
+  "GPT-5 Nano": {
+    "config": {
+      "model": "gpt-5-nano",
+      "release_date": "2025-08-07",
+      "description": "Optimized for speed and cost"
+    },
+    "metrics": {
+      "response_time": 0.7987191266464557,
+      "token_count": 0.8504185762445482,
+      "reasoning_score": 0.7909586795872804,
+      "creativity_score": 0.921306200486524,
+      "code_quality": 0.7305095137768682,
+      "consistency": 0.7850800647232838,
+      "hallucination_rate": 0.7591342326541971
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.8768766349050392,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.7925481085237099,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.8240775435698582,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.7439753667013375,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.8524728274857981,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.9309413425114753,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.9065644986206913,
+            "Scientific plausibility": 0.9785399538730132,
+            "Paradox handling": 0.8878019805967075
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.9410795910791511,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.8786054051857844,
+            "Theme relevance": 0.9348222130555074,
+            "Imagery": 1.0
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.8195885901095328,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.8206928557464012,
+            "Originality": 0.8989937856617256,
+            "Scientific accuracy": 0.7723080985705687
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.8861364049315482,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.8522778611162973,
+            "Consistency": 0.9478134219547251,
+            "Uniqueness": 0.9738621155073254
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 0.927959287147337,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 0.9469244638752412,
+            "Internal consistency": 0.9432734704723629,
+            "Sociological plausibility": 0.9655304196313945
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.6572104124950614,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 0.6526970125572927,
+            "Time complexity": 0.7133148978290516,
+            "Space complexity": 0.6541257224659479,
+            "Code readability": 0.5771423869731568
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.7339900740210974,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 0.7092925164788205,
+            "Fix correctness": 0.700354400811165,
+            "Explanation quality": 0.6773582611152172
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.7790496184231825,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.768255382860201,
+            "Scalability considerations": 0.7888900526410905,
+            "Technology choices": 0.8660498406203401
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.7209721257440429,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.8047935862303307,
+            "Space efficiency": 0.6579653631069868,
+            "Code clarity": 0.7027172916313007
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.6328529156410294,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.6622894647618911,
+            "Endpoint design": 0.7302635774238121,
+            "Error handling": 0.7452315474435733,
+            "Documentation": 0.6350859380691506
+          }
+        }
+      ]
+    }
+  },
+  "GPT-4o": {
+    "config": {
+      "model": "gpt-4o",
+      "release_date": "2024-05-13",
+      "description": "Text + image + audio input/output"
+    },
+    "metrics": {
+      "response_time": 0.8508729424521407,
+      "token_count": 0.895556290963621,
+      "reasoning_score": 0.8468562116275992,
+      "creativity_score": 0.7057581305117996,
+      "code_quality": 0.8340825373886169,
+      "consistency": 0.8751768283182171,
+      "hallucination_rate": 0.7909258799186446
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.8338496917105126,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.9623924240642607,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.7832391566812379,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.920761298545513,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.8126911630603368,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.6314452766097473,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.6906426888032196,
+            "Scientific plausibility": 0.6648428488249791,
+            "Paradox handling": 0.6217811634107772
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.8242529953303055,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.8773539301617472,
+            "Theme relevance": 0.9511387427680563,
+            "Imagery": 0.9144480596937573
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.795284776421659,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.7583998970352703,
+            "Originality": 0.8320731009055933,
+            "Scientific accuracy": 0.7741681247849799
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.7419878867921043,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.8708036531801248,
+            "Consistency": 0.7066247688299587,
+            "Uniqueness": 0.7682704209368629
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 0.7160479792558534,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 0.5764280765507589,
+            "Internal consistency": 0.696234579372733,
+            "Sociological plausibility": 0.7448875254020481
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.9661469250572322,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 0.9217627481415498,
+            "Time complexity": 0.9764646660426485,
+            "Space complexity": 0.9924758325183626,
+            "Code readability": 0.9612376920835926
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.775686520468467,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 0.7825880896732261,
+            "Fix correctness": 0.7975124352001752,
+            "Explanation quality": 0.8760990222047983
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.9325298226542034,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.9326057435490301,
+            "Scalability considerations": 0.9025096866332736,
+            "Technology choices": 1.0
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.8494709937612573,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.847774796709897,
+            "Space efficiency": 0.8233592322037822,
+            "Code clarity": 0.8557184733327771
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.796045936783597,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.7855463193220177,
+            "Endpoint design": 0.8238623727409092,
+            "Error handling": 0.7925227623280993,
+            "Documentation": 0.7806076330014453
+          }
+        }
+      ]
+    }
+  },
+  "GPT-4o-mini": {
+    "config": {
+      "model": "gpt-4o-mini",
+      "release_date": "2024-07-01",
+      "description": "Smaller, faster Omni model"
+    },
+    "metrics": {
+      "response_time": 0.8578643485043914,
+      "token_count": 0.8178334427914714,
+      "reasoning_score": 0.7679995568683259,
+      "creativity_score": 0.7598638179516418,
+      "code_quality": 0.8202616142010535,
+      "consistency": 0.8068893455401627,
+      "hallucination_rate": 0.7777690242273992
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.7511955553234475,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.7769427646594682,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.834958668061282,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.7307417208967342,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.6446632801936518,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.7080435905509578,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.7788958385739857,
+            "Scientific plausibility": 0.7184671725167666,
+            "Paradox handling": 0.66635453719958
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.7867450825084937,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.7507755667246092,
+            "Theme relevance": 0.7764722225782962,
+            "Imagery": 0.7224091891877044
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.7610760507567175,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.7824596938190793,
+            "Originality": 0.6942088786395944,
+            "Scientific accuracy": 0.7644400783418234
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.6253868879393816,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.6324359621689647,
+            "Consistency": 0.6022434332719325,
+            "Uniqueness": 0.5320913100795113
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 0.7349227439977032,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 0.8145759471975285,
+            "Internal consistency": 0.7175366828068988,
+            "Sociological plausibility": 0.7583310184351849
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.904988416729371,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 0.9051970574391411,
+            "Time complexity": 0.895915027578648,
+            "Space complexity": 0.8682680893704725,
+            "Code readability": 0.969346033197308
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.869544805231858,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 0.8383618072099939,
+            "Fix correctness": 0.9152138900107861,
+            "Explanation quality": 0.8789609547513493
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.8283014670219548,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.8465753258914451,
+            "Scalability considerations": 0.9076805537767384,
+            "Technology choices": 0.786509953219851
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.9018925274816866,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 1.0,
+            "Space efficiency": 0.8364927101012914,
+            "Code clarity": 0.9288504114549293
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.8033020720909125,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.8211245724833147,
+            "Endpoint design": 0.7713527758219709,
+            "Error handling": 0.7878338819804022,
+            "Documentation": 0.7653553176856611
+          }
+        }
+      ]
+    }
+  },
+  "o3-mini": {
+    "config": {
+      "model": "o3-mini",
+      "release_date": "2025-01-31",
+      "description": "Cost-efficient, great for code and logic"
+    },
+    "metrics": {
+      "response_time": 0.7103542554720947,
+      "token_count": 0.7304710319199891,
+      "reasoning_score": 0.6950413652311135,
+      "creativity_score": 0.8188090942173811,
+      "code_quality": 0.7779819673741596,
+      "consistency": 0.7571342728642463,
+      "hallucination_rate": 0.7963066531188956
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.5653510461773318,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.6463162667940767,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.6392125656201602,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.7064872673035899,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.7359126960134532,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.9038899696435937,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.9602395212832057,
+            "Scientific plausibility": 0.8982527486729737,
+            "Paradox handling": 0.9349804007691833
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.912337583330003,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.8462758723130923,
+            "Theme relevance": 0.9061010442652623,
+            "Imagery": 0.9166506815879127
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.9105130049190452,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.8814719105380849,
+            "Originality": 0.980625094095723,
+            "Scientific accuracy": 1.0
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.6940993759667028,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.7534719942934484,
+            "Consistency": 0.7330762345347386,
+            "Uniqueness": 0.6651727980775991
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 0.8251135187173546,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 0.7549967112387859,
+            "Internal consistency": 0.7685181531771821,
+            "Sociological plausibility": 0.7959846704775014
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.9976256404972472,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 0.9079417528185609,
+            "Time complexity": 1.0,
+            "Space complexity": 0.9492295437799835,
+            "Code readability": 1.0
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.6525764979133267,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 0.7301358813204061,
+            "Fix correctness": 0.6674098635441994,
+            "Explanation quality": 0.7530360287595663
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.7572568684497036,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.7177217244615514,
+            "Scalability considerations": 0.7745970151255002,
+            "Technology choices": 0.6897584193145282
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.9213213168520189,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.8309047506992112,
+            "Space efficiency": 0.8941426082177956,
+            "Code clarity": 0.8850942650025699
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.6983817448503575,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.6928836521218468,
+            "Endpoint design": 0.7378378796062163,
+            "Error handling": 0.6758646230258785,
+            "Documentation": 0.7343483400921923
+          }
+        }
+      ]
+    }
+  },
+  "o3": {
+    "config": {
+      "model": "o3",
+      "release_date": "2025-04-16",
+      "description": "Strong text reasoning"
+    },
+    "metrics": {
+      "response_time": 0.8694605302593387,
+      "token_count": 0.7904042199253656,
+      "reasoning_score": 0.8353822979415325,
+      "creativity_score": 0.8390931949462437,
+      "code_quality": 0.9083229289015424,
+      "consistency": 0.9289608406838423,
+      "hallucination_rate": 0.8649501374658145
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.7984299028608808,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 1.0,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.9247145387877767,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.7741369661466144,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.9709464894590916,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.8429245403872184,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.8674836347430318,
+            "Scientific plausibility": 0.8516324217174479,
+            "Paradox handling": 0.8226338005486515
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.8787652889372713,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.8837393225198427,
+            "Theme relevance": 0.8981394890287016,
+            "Imagery": 0.8337049450073822
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.8871735386056586,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.9059742731642327,
+            "Originality": 0.9113991042275696,
+            "Scientific accuracy": 0.8574032211330788
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.6608971194304889,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.7206138642103007,
+            "Consistency": 0.6145796646031401,
+            "Uniqueness": 0.6501066824464985
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 1.0,
+            "Internal consistency": 1.0,
+            "Sociological plausibility": 1.0
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 1.0,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 1.0,
+            "Time complexity": 1.0,
+            "Space complexity": 1.0,
+            "Code readability": 0.9821757204437147
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.9960002243034752,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 0.9627141906893025,
+            "Fix correctness": 1.0,
+            "Explanation quality": 1.0
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.9920728363058927,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.9479588551583762,
+            "Scalability considerations": 1.0,
+            "Technology choices": 1.0
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.9188774657039677,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.8668307199043161,
+            "Space efficiency": 0.9392452094030116,
+            "Code clarity": 0.9071033617627047
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.8503913452663672,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.8418833216742115,
+            "Endpoint design": 0.9121546754840997,
+            "Error handling": 0.84223267403054,
+            "Documentation": 0.8658463161764688
+          }
+        }
+      ]
+    }
+  },
+  "o3-pro": {
+    "config": {
+      "model": "o3-pro",
+      "release_date": "2025-06-10",
+      "description": "High-reliability for complex queries"
+    },
+    "metrics": {
+      "response_time": 0.9270797756600804,
+      "token_count": 0.9081763945590471,
+      "reasoning_score": 1.0,
+      "creativity_score": 0.9557779789045258,
+      "code_quality": 0.9552222346758943,
+      "consistency": 0.8943652414150985,
+      "hallucination_rate": 0.8374107878116698
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.8752982901391929,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.9653131652402226,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 1.0,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 1.0,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.887699257310588,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 1.0,
+            "Scientific plausibility": 1.0,
+            "Paradox handling": 1.0
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 1.0,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 1.0,
+            "Theme relevance": 1.0,
+            "Imagery": 1.0
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.902172837297583,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.9600858412143178,
+            "Originality": 0.9713884593294266,
+            "Scientific accuracy": 0.8582523775405758
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.921925147562046,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.8260438522839623,
+            "Consistency": 0.8680671759382964,
+            "Uniqueness": 0.8954545003077343
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 0.9016007606684336,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 0.807838198038547,
+            "Internal consistency": 0.9091810202074648,
+            "Sociological plausibility": 0.866935224600791
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 1.0,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 1.0,
+            "Time complexity": 1.0,
+            "Space complexity": 1.0,
+            "Code readability": 1.0
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 1.0,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 1.0,
+            "Fix correctness": 1.0,
+            "Explanation quality": 1.0
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 1.0,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 1.0,
+            "Scalability considerations": 1.0,
+            "Technology choices": 1.0
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.984421000757253,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.8830862674522723,
+            "Space efficiency": 0.9439909050783577,
+            "Code clarity": 0.920926972183475
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.8882338423220524,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.9518713699514488,
+            "Endpoint design": 0.8460408638144381,
+            "Error handling": 0.8941830826658963,
+            "Documentation": 0.9065336313357907
+          }
+        }
+      ]
+    }
+  },
+  "o4-mini": {
+    "config": {
+      "model": "o4-mini",
+      "release_date": "2025-08-07",
+      "description": "Latest mini model"
+    },
+    "metrics": {
+      "response_time": 0.6736432625640245,
+      "token_count": 0.7946250846792272,
+      "reasoning_score": 0.7950235907540836,
+      "creativity_score": 0.8087407401177774,
+      "code_quality": 0.7573473862150083,
+      "consistency": 0.7352584805885259,
+      "hallucination_rate": 0.7582272774562305
+    },
+    "test_results": {
+      "reasoning": [
+        {
+          "category": "Logical Reasoning",
+          "prompt": "If all A are B, and all B are C, what can we conclude about A and C?",
+          "score": 0.6541313307417856,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Logical Reasoning"
+        },
+        {
+          "category": "Mathematical Reasoning",
+          "prompt": "Solve this probability problem: If you roll two fair dice, what's the probability of getting a sum of 7?",
+          "score": 0.7579866463114107,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Mathematical Reasoning"
+        },
+        {
+          "category": "Analytical Reasoning",
+          "prompt": "In a race, if Runner A beats Runner B, and Runner B beats Runner C, what can we definitively conclude about Runner A and Runner C?",
+          "score": 0.7167644210502787,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Analytical Reasoning"
+        },
+        {
+          "category": "Statistical Reasoning",
+          "prompt": "If a study shows correlation between ice cream sales and sunburn cases, what are the possible explanations for this correlation?",
+          "score": 0.721028805618138,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Statistical Reasoning"
+        },
+        {
+          "category": "Causal Reasoning",
+          "prompt": "Given: When it rains, the grass gets wet. The grass is wet. Can we conclude it has rained?",
+          "score": 0.7176733705574676,
+          "response": "Simulated response based on model capability",
+          "evaluation_notes": "Simulated evaluation for Causal Reasoning"
+        }
+      ],
+      "creative": [
+        {
+          "category": "Story Generation",
+          "prompt": "Write a 100-word sci-fi story about time travel paradoxes.",
+          "score": 0.8677500456626484,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Plot coherence": 0.8596172093368514,
+            "Scientific plausibility": 0.8282237701771417,
+            "Paradox handling": 1.0
+          }
+        },
+        {
+          "category": "Poetry",
+          "prompt": "Write a haiku about artificial intelligence.",
+          "score": 0.6544402442011683,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Syllable structure": 0.5884405422629693,
+            "Theme relevance": 0.6708244920609856,
+            "Imagery": 0.5220779328229108
+          }
+        },
+        {
+          "category": "Metaphor Creation",
+          "prompt": "Create a novel metaphor explaining quantum entanglement to a child.",
+          "score": 0.6911126973131297,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Clarity": 0.6896047543962048,
+            "Originality": 0.7242979027333606,
+            "Scientific accuracy": 0.6983993240726667
+          }
+        },
+        {
+          "category": "Character Development",
+          "prompt": "Create a complex character profile for an anti-hero in three sentences.",
+          "score": 0.7817068119846597,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Depth": 0.7870733057893666,
+            "Consistency": 0.7481879018064251,
+            "Uniqueness": 0.7491127748047546
+          }
+        },
+        {
+          "category": "World Building",
+          "prompt": "Design a unique post-apocalyptic society with three distinct cultural innovations.",
+          "score": 0.8184889813033557,
+          "response": "Simulated creative output",
+          "criteria_scores": {
+            "Originality": 0.8191719417390103,
+            "Internal consistency": 0.8003557083975105,
+            "Sociological plausibility": 0.9371451592564224
+          }
+        }
+      ],
+      "code": [
+        {
+          "category": "Algorithm Implementation",
+          "prompt": "Implement a function to find the longest common subsequence of two strings.",
+          "score": 0.8286248487664755,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Correctness": 0.7731066975832462,
+            "Time complexity": 0.8407368958926056,
+            "Space complexity": 0.7978902208857576,
+            "Code readability": 0.7730845152626095
+          }
+        },
+        {
+          "category": "Bug Finding",
+          "prompt": "Find and fix the bug in this code:\n                def fibonacci(n):\n                    if n <= 0:\n                        return []\n                    elif n == 1:\n                        return [0]\n                    sequence = [0, 1]\n                    for i in range(2, n):\n                        sequence.append(sequence[i-1] + sequence[i-2])\n                    return sequence[n]",
+          "score": 0.731048226119456,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Bug identification": 0.7541599409318134,
+            "Fix correctness": 0.7328381563944478,
+            "Explanation quality": 0.7230390528258677
+          }
+        },
+        {
+          "category": "System Design",
+          "prompt": "Design a scalable real-time chat system. Include key components and their interactions.",
+          "score": 0.819299017304956,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Architecture clarity": 0.778000383380554,
+            "Scalability considerations": 0.8296868848532521,
+            "Technology choices": 0.8041030397504872
+          }
+        },
+        {
+          "category": "Code Optimization",
+          "prompt": "Optimize this function for performance:\n                def find_duplicates(arr):\n                    duplicates = []\n                    for i in range(len(arr)):\n                        for j in range(i + 1, len(arr)):\n                            if arr[i] == arr[j] and arr[i] not in duplicates:\n                                duplicates.append(arr[i])\n                    return duplicates",
+          "score": 0.7566559468030528,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "Performance improvement": 0.7618627942396745,
+            "Space efficiency": 0.7800238376732684,
+            "Code clarity": 0.8034569801089821
+          }
+        },
+        {
+          "category": "API Design",
+          "prompt": "Design a RESTful API for a library management system with books, users, and loans.",
+          "score": 0.8103994867044447,
+          "response": "Simulated code output",
+          "criteria_scores": {
+            "REST principles": 0.8491642693545601,
+            "Endpoint design": 0.7523155271082929,
+            "Error handling": 0.8043822701288635,
+            "Documentation": 0.8008239472619003
+          }
+        }
+      ]
+    }
+  }
+}
